@@ -18,38 +18,9 @@ It is inspired by the idea of Einstein Case Classification, but the classifier i
 
 ## 🔄 How it works
 
-```mermaid
-flowchart TD
-    A["📩 Tenant reports a repair"] --> B["⚡ Flow starts when the case<br/>has a description"]
-    B --> C["🧠 AI model in Apex suggests<br/>type, urgency and confidence"]
-    C --> D["🛡️ Safety rules check for gas, CO, electrics,<br/>flooding, break-ins and no heating"]
-    D --> E{"🚨 Emergency?"}
-    E -- Yes --> F["🔴 Emergency queue"]
-    E -- No --> G{"🎯 At least 80%<br/>confident?"}
-    G -- Yes --> H["🟢 Right repair team"]
-    G -- No --> I["🟡 Review queue"]
-    F --> J["👷 Officer confirms or corrects"]
-    H --> J
-    I --> J
-    J --> K["🌙 Model retrains at night<br/>on confirmed cases"]
-    K -. learns .-> C
-
-    classDef start fill:#0EA5E9,stroke:#0369A1,color:#fff
-    classDef ai fill:#7C3AED,stroke:#5B21B6,color:#fff
-    classDef ask fill:#1E293B,stroke:#0F172A,color:#fff
-    classDef red fill:#DC2626,stroke:#991B1B,color:#fff
-    classDef green fill:#15803D,stroke:#14532D,color:#fff
-    classDef amber fill:#FACC15,stroke:#A16207,color:#1F2937
-    classDef person fill:#0F766E,stroke:#134E4A,color:#fff
-    class A,B start
-    class C,K ai
-    class D amber
-    class E,G ask
-    class F red
-    class H green
-    class I amber
-    class J person
-```
+<p align="center">
+  <img src="assets/flow-chart.svg" width="720" alt="Flow chart. A tenant sends a repair message. A Flow starts. The AI model suggests type and urgency, then safety rules check it. Emergencies go to the emergency queue, cases the AI is at least 80% sure of go to the right repair team, and the rest go to a review queue. An officer confirms or corrects, and the AI learns at night from checked cases.">
+</p>
 
 **Why rules as well as AI?** A model can be wrong. The safety rules can raise urgency but never lower it, and an admin can edit them in Custom Metadata without code.
 
