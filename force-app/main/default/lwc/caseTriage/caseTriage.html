@@ -10,7 +10,7 @@
                 <lightning-combobox label="Urgency" value={urgency} options={urgencyOptions} onchange={handleUrgency}></lightning-combobox>
                 <lightning-button class="slds-m-top_small slds-show" variant="brand" label="Confirm" onclick={handleConfirm} disabled={busy}></lightning-button>
             </template>
-            <template lwc:else><p>This case has no AI suggestion yet.</p></template>
+            <template lwc:else><p>No AI suggestion yet. Add a description to this case, save it, then refresh the page.</p></template>
         </div>
     </lightning-card>
 </template>

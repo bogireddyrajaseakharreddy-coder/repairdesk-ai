@@ -7,6 +7,19 @@ public without sharing class TriageModelTrainer implements Schedulable {
         train();
     }
 
+    /** Called every night by a scheduled flow. Skips the run when nobody has confirmed a case since the last model. */
+    @InvocableMethod(label='Retrain Repair Classifier' category='RepairDesk')
+    public static void retrain() {
+        List<Triage_Model__c> latest = [SELECT CreatedDate FROM Triage_Model__c ORDER BY CreatedDate DESC LIMIT 1];
+        if (!latest.isEmpty() && [
+            SELECT COUNT() FROM Case
+            WHERE Triage_Status__c IN ('Accepted', 'Corrected') AND LastModifiedDate >= :latest[0].CreatedDate
+        ] == 0) {
+            return;
+        }
+        train();
+    }
+
     public static Triage_Model__c train() {
         TriageModel typeModel = new TriageModel();
         TriageModel urgencyModel = new TriageModel();

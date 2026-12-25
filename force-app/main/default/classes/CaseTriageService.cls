@@ -48,9 +48,10 @@ public without sharing class CaseTriageService {
         TriageModel.Prediction type = typeModel.predict(text);
         TriageModel.Prediction level = urgencyModel.predict(text);
         Result result = new Result();
-        result.repairType = type.label;
+        // Zero confidence means no word was recognised: suggest nothing and stay cautious on urgency.
+        result.repairType = type.confidence == 0 ? null : type.label;
         result.confidence = type.confidence;
-        result.urgency = level.label == null ? 'Urgent' : level.label;
+        result.urgency = level.confidence == 0 ? 'Urgent' : level.label;
         if (result.urgency == 'Emergency' && level.confidence < 0.5) {
             result.urgency = 'Urgent';
         }
@@ -72,7 +73,9 @@ public without sharing class CaseTriageService {
             }
         }
         result.reason = reasons.isEmpty()
-            ? 'Similar to past ' + (result.repairType == null ? 'repair' : result.repairType) + ' cases'
+            ? (result.repairType == null
+                ? 'Not recognised. A person needs to choose the type.'
+                : 'Similar to past ' + result.repairType + ' cases')
             : 'Safety rule: ' + String.join(reasons, '; ');
         return result;
     }

@@ -24,7 +24,7 @@ Measured with `eval/triage.js`, a JavaScript copy of the same algorithm. Trainin
 
 ## Salesforce tests
 
-7 of 7 Apex tests pass in a Developer Edition org, including a 200-case bulk test. Running in a real org also found two bugs that the offline test could not: cases were not reaching their team queue, and the retraining class would not run. Both are fixed.
+9 of 9 Apex tests pass in a Developer Edition org, including a 200-case bulk test. Running in a real org also found problems the offline test could not: cases were not reaching their team queue, the retraining class would not run, cases were missed when the description was added after saving, and unknown words still got a guess. All are fixed.
 
 ## Set up
 
@@ -34,6 +34,6 @@ Measured with `eval/triage.js`, a JavaScript copy of the same algorithm. Trainin
 
 Use a personal Developer or scratch org: the Flow runs on every new case, and the package makes **Repair Case Page** the default case page.
 
-Schedule `TriageModelTrainer` in Setup to retrain on confirmed cases.
+A scheduled flow retrains the model each night, only if an officer confirmed or corrected a case. Set its start date to a future date before deploying.
 
 Run the accuracy test: `node eval/triage.js test.txt hard.txt fresh.txt`

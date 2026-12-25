@@ -14,7 +14,7 @@ function predict(m,text){const V=Object.keys(m.vocab).length,ts=tokens(text).fil
  const mx=Math.max(...Object.values(s));let z=0,best,bv=-1;for(const l in s){s[l]=Math.exp(s[l]-mx);z+=s[l]}
  for(const l in s)if(s[l]>bv){bv=s[l];best=l}return{label:best,confidence:ts.length?bv/z:0}}
 const rules=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/rules.json')));
-function triage(tm,um,text){const c=clean(text),t=predict(tm,text),u=predict(um,text);let type=t.label,conf=t.confidence,urg=u.label;const why=[];
+function triage(tm,um,text){const c=clean(text),t=predict(tm,text),u=predict(um,text);let type=t.confidence?t.label:null,conf=t.confidence,urg=u.confidence?u.label:'Urgent';const why=[];
  if(urg==='Emergency'&&u.confidence<0.5)urg='Urgent';
  let forced=false;for(const r of rules){if(!new RegExp(r.pattern).test(c)||(r.also&&!new RegExp(r.also).test(c)))continue;why.push(r.reason);
   if(LEVEL[r.urgency]>LEVEL[urg])urg=r.urgency;if(r.type&&!forced){type=r.type;conf=1;forced=true}}

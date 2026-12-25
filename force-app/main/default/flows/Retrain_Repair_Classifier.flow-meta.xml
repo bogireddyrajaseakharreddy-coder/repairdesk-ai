@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+<actionCalls><name>Retrain</name><label>Retrain</label><locationX>176</locationX><locationY>300</locationY><actionName>TriageModelTrainer</actionName><actionType>apex</actionType><flowTransactionModel>CurrentTransaction</flowTransactionModel><nameSegment>TriageModelTrainer</nameSegment></actionCalls>
+<apiVersion>65.0</apiVersion><description>Trains a new model each night, only when an officer has confirmed or corrected a case.</description><interviewLabel>Retrain Repair Classifier Nightly {!$Flow.CurrentDateTime}</interviewLabel><label>Retrain Repair Classifier Nightly</label><processType>AutoLaunchedFlow</processType>
+<start><locationX>50</locationX><locationY>0</locationY><connector><targetReference>Retrain</targetReference></connector><schedule><frequency>Daily</frequency><startDate>2027-01-04</startDate><startTime>02:00:00.000Z</startTime></schedule><triggerType>Scheduled</triggerType></start>
+<status>Active</status></Flow>

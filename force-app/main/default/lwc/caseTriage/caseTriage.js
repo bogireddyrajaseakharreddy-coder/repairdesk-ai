@@ -67,7 +67,7 @@ export default class CaseTriage extends LightningElement {
         try {
             await confirm({ caseId: this.recordId, repairType: this.type, urgency: this.urgency });
             await notifyRecordUpdateAvailable([{ recordId: this.recordId }]);
-            this.dispatchEvent(new ShowToastEvent({ title: 'Saved', message: 'The AI will learn from this next time it trains.', variant: 'success' }));
+            this.dispatchEvent(new ShowToastEvent({ title: 'Saved', message: 'The AI will learn from this tonight.', variant: 'success' }));
         } catch (error) {
             this.dispatchEvent(new ShowToastEvent({ title: 'Not saved', message: error.body?.message || 'Try again.', variant: 'error' }));
         } finally {

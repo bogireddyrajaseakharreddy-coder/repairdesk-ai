@@ -44,9 +44,22 @@ private class CaseTriageTest {
     }
 
     @IsTest
+    static void descriptionAddedLaterIsClassified() {
+        Case c = new Case(Subject = 'Added later');
+        insert c;
+        Assert.isNull([SELECT Triage_Status__c FROM Case WHERE Id = :c.Id].Triage_Status__c);
+        c.Description = 'Tap is dripping and I can smell gas';
+        update c;
+        Assert.areEqual('Emergency', [SELECT Repair_Urgency__c FROM Case WHERE Id = :c.Id].Repair_Urgency__c);
+    }
+
+    @IsTest
     static void unknownWordsGoToAPerson() {
         Case c = report('Zebra xylophone');
         Assert.isNull(c.Repair_Type__c);
+        Assert.isNull(c.Suggested_Type__c);
+        Assert.areEqual('Urgent', c.Repair_Urgency__c);
+        Assert.areEqual(queueId('Repairs_Review'), c.OwnerId);
         Assert.areEqual('Needs review', c.Triage_Status__c);
     }
 
@@ -81,6 +94,16 @@ private class CaseTriageTest {
         Test.startTest();
         new TriageModelTrainer().execute(null);
         Test.stopTest();
+        Assert.areEqual(1, [SELECT COUNT() FROM Triage_Model__c WHERE Training_Cases__c = 6]);
+    }
+
+    @IsTest
+    static void nightlyRetrainRunsOnlyWhenNeeded() {
+        TriageModelTrainer.retrain();
+        Assert.areEqual(1, [SELECT COUNT() FROM Triage_Model__c], 'Nothing new was confirmed');
+        Case c = report('Kitchen tap dripping, kitchen tap dripping');
+        CaseTriageController.confirm(c.Id, 'Plumbing and Leaks', 'Routine');
+        TriageModelTrainer.retrain();
         Assert.areEqual(1, [SELECT COUNT() FROM Triage_Model__c WHERE Training_Cases__c = 6]);
     }
 
