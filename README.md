@@ -53,7 +53,7 @@ flowchart TD
 
 **Why rules as well as AI?** A model can be wrong. The safety rules can raise urgency but never lower it, and an admin can edit them in Custom Metadata without code.
 
-## 👀 Real results from the org
+## 👀 Examples
 
 | Tenant writes | Type | Urgency | Goes to |
 |---|---|---|---|
@@ -61,6 +61,8 @@ flowchart TD
 | Boiler died this morning, no hot water | Heating and Hot Water | 🟠 Urgent | Repairs Heating |
 | Bathroom tap keeps dripping | Plumbing and Leaks | 🟢 Routine | Repairs Plumbing |
 | Zebra xylophone | Not recognised | 🟠 Urgent | Repairs Review |
+
+The first three are cases from the org. The last one is checked by an Apex test.
 
 ## 🧩 What is inside
 
