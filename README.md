@@ -22,6 +22,21 @@ It is inspired by the idea of Einstein Case Classification, but the classifier i
   <img src="assets/flow-chart.svg" width="720" alt="Flow chart. A tenant sends a repair message. A Flow starts. The AI model suggests type and urgency, then safety rules check it. Emergencies go to the emergency queue, cases the AI is at least 80% sure of go to the right repair team, and the rest go to a review queue. An officer confirms or corrects, and the AI learns at night from checked cases.">
 </p>
 
+### Step by step
+
+1. **Tenant sends a repair message.** It arrives in Salesforce as a case.
+2. **Flow starts by itself.** It runs when an open case has a description, even if the description is added later.
+3. **AI model suggests.** It compares the words with past repair messages, then suggests a type and an urgency with a confidence score.
+4. **Safety rules check.** They look for danger, such as a gas smell, sparks, flooding, or no heating with a baby or older person at home.
+5. **The case is sent to a queue.**
+   - 🔴 **Emergency:** straight to the emergency queue, even when the AI is not sure of the type.
+   - 🟢 **80% sure or more:** straight to the right repair team.
+   - 🟡 **Not sure:** to the review queue, where a person chooses.
+6. **Officer confirms or corrects.** They use a panel on the case page, so a person always has the final say.
+7. **AI learns at night.** It retrains only on cases a person has checked, so it never learns from its own guesses.
+
+**Example:** *"Tap is dripping and I can smell gas"* sounds like a plumbing job. The gas rule sees "smell gas", changes the type to Gas Safety, raises the urgency to Emergency and sends it to the emergency queue.
+
 **Why rules as well as AI?** A model can be wrong. The safety rules can raise urgency but never lower it, and an admin can edit them in Custom Metadata without code.
 
 ## 👀 Examples
