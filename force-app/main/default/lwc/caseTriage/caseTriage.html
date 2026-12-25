@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="AI repair triage" icon-name="standard:case">
+        <div class="slds-p-horizontal_medium">
+            <template lwc:if={hasSuggestion}>
+                <p class={urgencyClass}>{suggestedUrgency}</p>
+                <p class="slds-text-heading_small slds-m-top_small">{suggestedType}</p>
+                <p class="slds-text-color_weak">{confidence}% confident. {reason}</p>
+                <p class="slds-m-top_x-small">Status: {status}</p>
+                <lightning-combobox label="Repair type" value={type} options={typeOptions} onchange={handleType}></lightning-combobox>
+                <lightning-combobox label="Urgency" value={urgency} options={urgencyOptions} onchange={handleUrgency}></lightning-combobox>
+                <lightning-button class="slds-m-top_small slds-show" variant="brand" label="Confirm" onclick={handleConfirm} disabled={busy}></lightning-button>
+            </template>
+            <template lwc:else><p>This case has no AI suggestion yet.</p></template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,15 @@
+Gas Safety|Emergency|theres a funny eggy smell by the hob and im feeling sick
+Gas Safety|Emergency|gass smell in flat pls help
+Gas Safety|Emergency|My carbon monoxide alarm wont stop
+Electrical|Emergency|The consumer unit is making a crackling noise and smells like burnt plastic
+Electrical|Emergency|water is dripping into the light fitting
+Electrical|Emergency|my son touched the lamp and it gave him a shock
+Heating and Hot Water|Emergency|boiler not working and my dad is 90 with a heart condition
+Heating and Hot Water|Emergency|freezing in here, radiators dead, twins are 3 weeks old
+Plumbing and Leaks|Emergency|water everywhere cant find the stopcock
+Plumbing and Leaks|Emergency|ceiling has come down after the leak upstairs
+Doors Windows and Security|Emergency|my ex smashed the door in and I am scared he will come back
+Doors Windows and Security|Emergency|we were robbed last night and the lock is broken
+Damp and Mould|Urgent|kids room is full of mold and doctor says it is making them ill
+Plumbing and Leaks|Routine|tap in bathrom drips
+Heating and Hot Water|Routine|heating is fine but the dial is hard to read

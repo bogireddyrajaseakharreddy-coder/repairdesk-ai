@@ -1,0 +1,72 @@
+Damp and Mould|Urgent|Black mould is spreading across the bedroom wall and my son has asthma
+Damp and Mould|Routine|There is a small patch of mould on the bathroom ceiling
+Damp and Mould|Routine|Condensation on the windows every morning and damp patches underneath
+Damp and Mould|Urgent|Mould has covered the whole wall in the childrens room and it smells
+Damp and Mould|Routine|Wallpaper is peeling because the wall feels damp
+Damp and Mould|Urgent|Damp and black spots are getting worse and my chest hurts at night
+Damp and Mould|Routine|Musty smell in the hallway cupboard and the coats feel damp
+Damp and Mould|Urgent|Black mould on the ceiling above the baby cot
+Damp and Mould|Routine|Extractor fan in bathroom does not clear steam and mould is starting
+Damp and Mould|Routine|Paint is bubbling on the outside wall with a brown damp stain
+Damp and Mould|Urgent|My clothes and mattress are covered in mould and I keep coughing
+Damp and Mould|Routine|Green fungus growing in the corner of the kitchen
+Heating and Hot Water|Urgent|No heating since yesterday and the flat is freezing
+Heating and Hot Water|Urgent|The boiler has stopped working and we have no hot water
+Heating and Hot Water|Routine|One radiator in the lounge is cold at the top
+Heating and Hot Water|Routine|The thermostat display is blank but the heating still comes on
+Heating and Hot Water|Urgent|Boiler shows an error code and will not turn on
+Heating and Hot Water|Routine|Radiators make a banging noise when heating starts
+Heating and Hot Water|Urgent|Hot water runs out after one minute and the shower is cold
+Heating and Hot Water|Routine|Boiler pressure keeps dropping and I have to top it up every week
+Heating and Hot Water|Urgent|House is very cold because all radiators are off
+Heating and Hot Water|Routine|Please can the boiler have its yearly service
+Heating and Hot Water|Emergency|My elderly mother has no heating and it is below zero outside
+Heating and Hot Water|Routine|Heating timer is not switching off at the right time
+Plumbing and Leaks|Routine|Kitchen tap is dripping all the time
+Plumbing and Leaks|Emergency|Burst pipe and water is pouring through the ceiling
+Plumbing and Leaks|Urgent|Toilet will not flush and it is the only one we have
+Plumbing and Leaks|Routine|Sink drains slowly in the bathroom
+Plumbing and Leaks|Urgent|Water is leaking from under the kitchen sink into the cupboard
+Plumbing and Leaks|Emergency|The flat is flooding and I cannot turn the water off
+Plumbing and Leaks|Routine|Shower head is loose and sprays everywhere
+Plumbing and Leaks|Urgent|The toilet is blocked and overflowing
+Plumbing and Leaks|Urgent|A pipe behind the washing machine is leaking on the floor
+Plumbing and Leaks|Routine|Low water pressure from the kitchen tap
+Plumbing and Leaks|Routine|Bath sealant has come away around the edge
+Plumbing and Leaks|Urgent|Drain outside is blocked and sewage smells bad
+Electrical|Emergency|Sparks came out of the socket when I plugged in the kettle
+Electrical|Urgent|Half the sockets in the house have no power
+Electrical|Routine|Hallway light bulb fitting is broken
+Electrical|Emergency|There is a burning smell from the fuse box
+Electrical|Urgent|Electricity keeps tripping whenever I use the cooker
+Electrical|Routine|The light switch in the bedroom is stiff
+Electrical|Routine|Outside security light stays on all day
+Electrical|Emergency|Bare wires are hanging from the ceiling light
+Electrical|Urgent|Smoke alarm is not working when I press test
+Electrical|Routine|Smoke alarm beeps every minute and needs a new battery
+Electrical|Urgent|Lights flicker in every room and then go off
+Electrical|Routine|Doorbell has no power
+Gas Safety|Emergency|I can smell gas in the kitchen
+Gas Safety|Emergency|Strong smell of gas near the meter cupboard
+Gas Safety|Emergency|The carbon monoxide alarm is going off
+Gas Safety|Emergency|Gas hob will not turn off and I hear hissing
+Gas Safety|Urgent|The flame on my gas cooker is yellow instead of blue
+Gas Safety|Routine|My gas safety certificate has run out and I need a new check
+Gas Safety|Routine|When is the annual gas safety inspection
+Gas Safety|Urgent|Gas meter looks damaged after someone hit it
+Gas Safety|Emergency|We all have headaches and the CO detector is flashing red
+Gas Safety|Routine|I missed the gas engineer visit and need another appointment
+Gas Safety|Urgent|Gas fire has soot marks around it
+Gas Safety|Routine|Need the carbon monoxide detector replaced as it is out of date
+Doors Windows and Security|Urgent|Front door will not lock
+Doors Windows and Security|Routine|Bedroom window handle is loose
+Doors Windows and Security|Emergency|Someone broke in and kicked the front door off
+Doors Windows and Security|Urgent|Ground floor window is smashed and glass is everywhere
+Doors Windows and Security|Routine|Kitchen door does not close properly and sticks
+Doors Windows and Security|Urgent|I have lost my keys and the lock needs changing
+Doors Windows and Security|Routine|Draught coming in around the window frame
+Doors Windows and Security|Routine|Garden gate hinge is broken
+Doors Windows and Security|Urgent|Main entrance door to the building is stuck open all night
+Doors Windows and Security|Routine|Double glazing has gone misty between the glass
+Doors Windows and Security|Urgent|Back door lock is broken and anyone can walk in
+Doors Windows and Security|Routine|Letterbox flap has fallen off the front door

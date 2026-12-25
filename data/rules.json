@@ -1,0 +1,65 @@
+[
+ {
+  "name": "Gas_Smell",
+  "label": "Gas smell",
+  "pattern": "\\b(smell\\w*|stink\\w*|stench|odou?r|whiff|hiss\\w*|leak\\w*)\\b.*\\b(gas|gass|gaz|gassy)\\b|\\b(gas|gass|gaz|gassy)\\b.*\\b(smell\\w*|stink\\w*|stench|odou?r|whiff|hiss\\w*|leak\\w*)\\b|\\brotten eggs?\\b|\\b(eggy|sulphur|sulfur)\\b",
+  "also": null,
+  "urgency": "Emergency",
+  "type": "Gas Safety",
+  "reason": "Possible gas leak"
+ },
+ {
+  "name": "CO_Alarm",
+  "label": "Carbon monoxide alarm",
+  "pattern": "\\b(co|carbon monoxide)\\b.*\\b(going off|went off|wont stop|will not stop|keeps|sound\\w*|flash\\w*|ring\\w*|beep\\w*|dizzy|headaches?|sick)\\b",
+  "also": null,
+  "urgency": "Emergency",
+  "type": "Gas Safety",
+  "reason": "Possible carbon monoxide"
+ },
+ {
+  "name": "Electric_Danger",
+  "label": "Electrical danger",
+  "pattern": "\\b(sparks?|sparking|electrocuted|zapped)\\b|\\b(electric|a) shock\\b|\\b(bare|exposed|hanging|live) (wires?|cables?)\\b|\\b(wires?|cables?) (are|is) (bare|exposed|hanging)\\b|\\b(socket|plug|fuse|switch|wires?|wiring|consumer unit|extension lead|cable|lamp|light fitting|electrics?)\\b.*\\b(smoke|smoking|burn\\w*|hot|fire|melt\\w*|crackl\\w*|buzz\\w*)\\b|\\b(smoke|smoking|burn\\w*|melt\\w*)\\b.*\\b(socket|plug|fuse|switch|wires?|wiring|consumer unit|extension lead|cable|lamp|light fitting|electrics?)\\b|\\b(water|leak\\w*|drip\\w*|wet)\\b.*\\b(light fitting|lights|fuse (box|board)|consumer unit|sockets?|electrics?)\\b",
+  "also": null,
+  "urgency": "Emergency",
+  "type": "Electrical",
+  "reason": "Risk of fire or electric shock"
+ },
+ {
+  "name": "Flooding",
+  "label": "Flooding",
+  "pattern": "\\b(flood\\w*|burst|gushing|pouring|spraying)\\b|\\bwater everywhere\\b|\\b(cant|cannot|can not) (stop|find the stopcock|turn (it|the water) off)\\b|\\bceiling\\b.*\\b(bulging|collaps\\w*|come down|came down|fell|fallen)\\b",
+  "also": null,
+  "urgency": "Emergency",
+  "type": "Plumbing and Leaks",
+  "reason": "Uncontrolled water"
+ },
+ {
+  "name": "Break_In",
+  "label": "Break-in",
+  "pattern": "\\b(broke in|broken into|break in|burgl\\w*|robbed|robbery|intruder|forced)\\b|\\b(kicked|smashed)\\b.*\\bdoor\\b|\\btried to get in\\b",
+  "also": null,
+  "urgency": "Emergency",
+  "type": "Doors Windows and Security",
+  "reason": "Home is not secure after a break-in"
+ },
+ {
+  "name": "No_Heat_Vulnerable",
+  "label": "No heating, vulnerable person",
+  "pattern": "\\b(no|without) (heat|heating)\\b|\\b(heating|boiler|radiators?)\\b.*\\b(off|broken|stopped|not working|died|dead|gone|cold)\\b",
+  "also": "\\b(baby|babies|newborn|infant|toddler|twins|weeks old|elderly|gran|grandmother|grandad|pregnant|disabled|wheelchair|heart condition|oxygen)\\b|\\b(am|is|aged) (6[5-9]|[7-9]\\d)\\b|\\b(6[5-9]|[7-9]\\d) years? old\\b",
+  "urgency": "Emergency",
+  "type": "Heating and Hot Water",
+  "reason": "No heating with a vulnerable person at home"
+ },
+ {
+  "name": "Mould_Health",
+  "label": "Mould and health",
+  "pattern": "\\b(mould|mold|damp|fungus|black)\\b",
+  "also": "\\b(asthma|inhaler|cough\\w*|breath\\w*|chest|baby|newborn|toddler|doctor|ill|sick)\\b",
+  "urgency": "Urgent",
+  "type": null,
+  "reason": "Damp or mould with a health risk"
+ }
+]

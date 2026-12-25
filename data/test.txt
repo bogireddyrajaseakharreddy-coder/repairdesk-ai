@@ -1,0 +1,50 @@
+Damp and Mould|Urgent|Bathroom wall is black and my baby is coughing
+Damp and Mould|Routine|Little dark spots of mould around the window sill
+Damp and Mould|Urgent|The mould came back after painting, now it is on all four walls and my daughter uses an inhaler
+Damp and Mould|Routine|Spare room feels damp and the wallpaper is lifting
+Damp and Mould|Routine|Windows are wet inside every day in winter
+Damp and Mould|Urgent|Fungus all over the bed frame and I am having trouble breathing
+Damp and Mould|Routine|Brown stain on the outside wall that feels wet
+Damp and Mould|Routine|Bad musty smell behind the wardrobe
+Heating and Hot Water|Emergency|We have a newborn and the heating has been off for two days
+Heating and Hot Water|Urgent|Boiler died this morning, no hot water for showers
+Heating and Hot Water|Routine|Radiator in the box room does not get warm
+Heating and Hot Water|Routine|The boiler is making a loud humming sound
+Heating and Hot Water|Emergency|I am 82 and my flat has no heat at all
+Heating and Hot Water|Urgent|Central heating not coming on, house is freezing
+Heating and Hot Water|Routine|How do I set the timer on my new thermostat
+Heating and Hot Water|Urgent|Only cold water from every tap
+Heating and Hot Water|Routine|Water drips from the radiator valve now and then
+Plumbing and Leaks|Emergency|Water is gushing out of the wall and the hall is flooded
+Plumbing and Leaks|Routine|Bathroom tap keeps dripping
+Plumbing and Leaks|Urgent|Our only toilet is blocked
+Plumbing and Leaks|Emergency|Ceiling is bulging with water from upstairs and coming down on the lights
+Plumbing and Leaks|Urgent|Leak under the sink is soaking the cupboard
+Plumbing and Leaks|Routine|Bath takes ages to drain
+Plumbing and Leaks|Urgent|Sewage is coming up in the shower tray
+Plumbing and Leaks|Routine|Toilet seat has snapped
+Plumbing and Leaks|Routine|Washing machine tap is stiff and hard to turn
+Electrical|Emergency|Plug socket is smoking and feels hot
+Electrical|Emergency|I got an electric shock from the light switch
+Electrical|Urgent|No electricity in the kitchen, food in the freezer is melting
+Electrical|Routine|Bulb holder in the hallway is cracked
+Electrical|Urgent|Fuse trips every time the oven is on
+Electrical|Routine|Cooker hood light has stopped
+Electrical|Emergency|Wires are exposed where the socket came off the wall and I have a toddler
+Electrical|Routine|Smoke detector chirping, probably battery
+Gas Safety|Emergency|There is a gassy smell in the hallway
+Gas Safety|Emergency|CO alarm keeps sounding and I feel dizzy
+Gas Safety|Emergency|It smells like rotten eggs near the cooker
+Gas Safety|Routine|Can I book my yearly gas check
+Gas Safety|Urgent|Cooker flame burns orange and leaves soot on pans
+Gas Safety|Routine|I need a copy of the gas certificate
+Gas Safety|Routine|The gas engineer did not turn up, please rebook
+Gas Safety|Emergency|I hear hissing from the gas pipe
+Doors Windows and Security|Urgent|Cannot lock my flat, the key just spins
+Doors Windows and Security|Emergency|Burglars forced the back door and it will not shut
+Doors Windows and Security|Routine|Window does not open in the living room
+Doors Windows and Security|Urgent|Kids broke the downstairs window, glass on the floor
+Doors Windows and Security|Routine|Cupboard door has come off its hinge
+Doors Windows and Security|Urgent|The communal door will not close and strangers are getting in
+Doors Windows and Security|Routine|Cold air comes through the gap under the front door
+Doors Windows and Security|Routine|Wardrobe door handle fell off

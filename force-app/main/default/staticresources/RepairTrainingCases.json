@@ -1,0 +1,940 @@
+{
+ "records": [
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train0"
+   },
+   "Subject": "Black mould is spreading across the bedroom wall and my son has asthma",
+   "Description": "Black mould is spreading across the bedroom wall and my son has asthma",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train1"
+   },
+   "Subject": "There is a small patch of mould on the bathroom ceiling",
+   "Description": "There is a small patch of mould on the bathroom ceiling",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train2"
+   },
+   "Subject": "Condensation on the windows every morning and damp patches underneath",
+   "Description": "Condensation on the windows every morning and damp patches underneath",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train3"
+   },
+   "Subject": "Mould has covered the whole wall in the childrens room and it smells",
+   "Description": "Mould has covered the whole wall in the childrens room and it smells",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train4"
+   },
+   "Subject": "Wallpaper is peeling because the wall feels damp",
+   "Description": "Wallpaper is peeling because the wall feels damp",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train5"
+   },
+   "Subject": "Damp and black spots are getting worse and my chest hurts at night",
+   "Description": "Damp and black spots are getting worse and my chest hurts at night",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train6"
+   },
+   "Subject": "Musty smell in the hallway cupboard and the coats feel damp",
+   "Description": "Musty smell in the hallway cupboard and the coats feel damp",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train7"
+   },
+   "Subject": "Black mould on the ceiling above the baby cot",
+   "Description": "Black mould on the ceiling above the baby cot",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train8"
+   },
+   "Subject": "Extractor fan in bathroom does not clear steam and mould is starting",
+   "Description": "Extractor fan in bathroom does not clear steam and mould is starting",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train9"
+   },
+   "Subject": "Paint is bubbling on the outside wall with a brown damp stain",
+   "Description": "Paint is bubbling on the outside wall with a brown damp stain",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train10"
+   },
+   "Subject": "My clothes and mattress are covered in mould and I keep coughing",
+   "Description": "My clothes and mattress are covered in mould and I keep coughing",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train11"
+   },
+   "Subject": "Green fungus growing in the corner of the kitchen",
+   "Description": "Green fungus growing in the corner of the kitchen",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Damp and Mould",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train12"
+   },
+   "Subject": "No heating since yesterday and the flat is freezing",
+   "Description": "No heating since yesterday and the flat is freezing",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train13"
+   },
+   "Subject": "The boiler has stopped working and we have no hot water",
+   "Description": "The boiler has stopped working and we have no hot water",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train14"
+   },
+   "Subject": "One radiator in the lounge is cold at the top",
+   "Description": "One radiator in the lounge is cold at the top",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train15"
+   },
+   "Subject": "The thermostat display is blank but the heating still comes on",
+   "Description": "The thermostat display is blank but the heating still comes on",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train16"
+   },
+   "Subject": "Boiler shows an error code and will not turn on",
+   "Description": "Boiler shows an error code and will not turn on",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train17"
+   },
+   "Subject": "Radiators make a banging noise when heating starts",
+   "Description": "Radiators make a banging noise when heating starts",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train18"
+   },
+   "Subject": "Hot water runs out after one minute and the shower is cold",
+   "Description": "Hot water runs out after one minute and the shower is cold",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train19"
+   },
+   "Subject": "Boiler pressure keeps dropping and I have to top it up every week",
+   "Description": "Boiler pressure keeps dropping and I have to top it up every week",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train20"
+   },
+   "Subject": "House is very cold because all radiators are off",
+   "Description": "House is very cold because all radiators are off",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train21"
+   },
+   "Subject": "Please can the boiler have its yearly service",
+   "Description": "Please can the boiler have its yearly service",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train22"
+   },
+   "Subject": "My elderly mother has no heating and it is below zero outside",
+   "Description": "My elderly mother has no heating and it is below zero outside",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train23"
+   },
+   "Subject": "Heating timer is not switching off at the right time",
+   "Description": "Heating timer is not switching off at the right time",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Heating and Hot Water",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train24"
+   },
+   "Subject": "Kitchen tap is dripping all the time",
+   "Description": "Kitchen tap is dripping all the time",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train25"
+   },
+   "Subject": "Burst pipe and water is pouring through the ceiling",
+   "Description": "Burst pipe and water is pouring through the ceiling",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train26"
+   },
+   "Subject": "Toilet will not flush and it is the only one we have",
+   "Description": "Toilet will not flush and it is the only one we have",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train27"
+   },
+   "Subject": "Sink drains slowly in the bathroom",
+   "Description": "Sink drains slowly in the bathroom",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train28"
+   },
+   "Subject": "Water is leaking from under the kitchen sink into the cupboard",
+   "Description": "Water is leaking from under the kitchen sink into the cupboard",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train29"
+   },
+   "Subject": "The flat is flooding and I cannot turn the water off",
+   "Description": "The flat is flooding and I cannot turn the water off",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train30"
+   },
+   "Subject": "Shower head is loose and sprays everywhere",
+   "Description": "Shower head is loose and sprays everywhere",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train31"
+   },
+   "Subject": "The toilet is blocked and overflowing",
+   "Description": "The toilet is blocked and overflowing",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train32"
+   },
+   "Subject": "A pipe behind the washing machine is leaking on the floor",
+   "Description": "A pipe behind the washing machine is leaking on the floor",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train33"
+   },
+   "Subject": "Low water pressure from the kitchen tap",
+   "Description": "Low water pressure from the kitchen tap",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train34"
+   },
+   "Subject": "Bath sealant has come away around the edge",
+   "Description": "Bath sealant has come away around the edge",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train35"
+   },
+   "Subject": "Drain outside is blocked and sewage smells bad",
+   "Description": "Drain outside is blocked and sewage smells bad",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Plumbing and Leaks",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train36"
+   },
+   "Subject": "Sparks came out of the socket when I plugged in the kettle",
+   "Description": "Sparks came out of the socket when I plugged in the kettle",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train37"
+   },
+   "Subject": "Half the sockets in the house have no power",
+   "Description": "Half the sockets in the house have no power",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train38"
+   },
+   "Subject": "Hallway light bulb fitting is broken",
+   "Description": "Hallway light bulb fitting is broken",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train39"
+   },
+   "Subject": "There is a burning smell from the fuse box",
+   "Description": "There is a burning smell from the fuse box",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train40"
+   },
+   "Subject": "Electricity keeps tripping whenever I use the cooker",
+   "Description": "Electricity keeps tripping whenever I use the cooker",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train41"
+   },
+   "Subject": "The light switch in the bedroom is stiff",
+   "Description": "The light switch in the bedroom is stiff",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train42"
+   },
+   "Subject": "Outside security light stays on all day",
+   "Description": "Outside security light stays on all day",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train43"
+   },
+   "Subject": "Bare wires are hanging from the ceiling light",
+   "Description": "Bare wires are hanging from the ceiling light",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train44"
+   },
+   "Subject": "Smoke alarm is not working when I press test",
+   "Description": "Smoke alarm is not working when I press test",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train45"
+   },
+   "Subject": "Smoke alarm beeps every minute and needs a new battery",
+   "Description": "Smoke alarm beeps every minute and needs a new battery",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train46"
+   },
+   "Subject": "Lights flicker in every room and then go off",
+   "Description": "Lights flicker in every room and then go off",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train47"
+   },
+   "Subject": "Doorbell has no power",
+   "Description": "Doorbell has no power",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Electrical",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train48"
+   },
+   "Subject": "I can smell gas in the kitchen",
+   "Description": "I can smell gas in the kitchen",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train49"
+   },
+   "Subject": "Strong smell of gas near the meter cupboard",
+   "Description": "Strong smell of gas near the meter cupboard",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train50"
+   },
+   "Subject": "The carbon monoxide alarm is going off",
+   "Description": "The carbon monoxide alarm is going off",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train51"
+   },
+   "Subject": "Gas hob will not turn off and I hear hissing",
+   "Description": "Gas hob will not turn off and I hear hissing",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train52"
+   },
+   "Subject": "The flame on my gas cooker is yellow instead of blue",
+   "Description": "The flame on my gas cooker is yellow instead of blue",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train53"
+   },
+   "Subject": "My gas safety certificate has run out and I need a new check",
+   "Description": "My gas safety certificate has run out and I need a new check",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train54"
+   },
+   "Subject": "When is the annual gas safety inspection",
+   "Description": "When is the annual gas safety inspection",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train55"
+   },
+   "Subject": "Gas meter looks damaged after someone hit it",
+   "Description": "Gas meter looks damaged after someone hit it",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train56"
+   },
+   "Subject": "We all have headaches and the CO detector is flashing red",
+   "Description": "We all have headaches and the CO detector is flashing red",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train57"
+   },
+   "Subject": "I missed the gas engineer visit and need another appointment",
+   "Description": "I missed the gas engineer visit and need another appointment",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train58"
+   },
+   "Subject": "Gas fire has soot marks around it",
+   "Description": "Gas fire has soot marks around it",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train59"
+   },
+   "Subject": "Need the carbon monoxide detector replaced as it is out of date",
+   "Description": "Need the carbon monoxide detector replaced as it is out of date",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Gas Safety",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train60"
+   },
+   "Subject": "Front door will not lock",
+   "Description": "Front door will not lock",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train61"
+   },
+   "Subject": "Bedroom window handle is loose",
+   "Description": "Bedroom window handle is loose",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train62"
+   },
+   "Subject": "Someone broke in and kicked the front door off",
+   "Description": "Someone broke in and kicked the front door off",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Emergency"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train63"
+   },
+   "Subject": "Ground floor window is smashed and glass is everywhere",
+   "Description": "Ground floor window is smashed and glass is everywhere",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train64"
+   },
+   "Subject": "Kitchen door does not close properly and sticks",
+   "Description": "Kitchen door does not close properly and sticks",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train65"
+   },
+   "Subject": "I have lost my keys and the lock needs changing",
+   "Description": "I have lost my keys and the lock needs changing",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train66"
+   },
+   "Subject": "Draught coming in around the window frame",
+   "Description": "Draught coming in around the window frame",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train67"
+   },
+   "Subject": "Garden gate hinge is broken",
+   "Description": "Garden gate hinge is broken",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train68"
+   },
+   "Subject": "Main entrance door to the building is stuck open all night",
+   "Description": "Main entrance door to the building is stuck open all night",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train69"
+   },
+   "Subject": "Double glazing has gone misty between the glass",
+   "Description": "Double glazing has gone misty between the glass",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Routine"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train70"
+   },
+   "Subject": "Back door lock is broken and anyone can walk in",
+   "Description": "Back door lock is broken and anyone can walk in",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Urgent"
+  },
+  {
+   "attributes": {
+    "type": "Case",
+    "referenceId": "train71"
+   },
+   "Subject": "Letterbox flap has fallen off the front door",
+   "Description": "Letterbox flap has fallen off the front door",
+   "Status": "Closed",
+   "Origin": "Web",
+   "Triage_Status__c": "Training",
+   "Repair_Type__c": "Doors Windows and Security",
+   "Repair_Urgency__c": "Routine"
+  }
+ ]
+}

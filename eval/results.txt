@@ -1,0 +1,53 @@
+Leave-one-out on training data {
+  n: 72,
+  type: 58,
+  urgency: 48,
+  emergencies: '12/12',
+  falseEm: 7,
+  auto: 38,
+  autoOk: 38
+}
+test.txt {
+  n: 50,
+  type: 45,
+  urgency: 41,
+  emergencies: '12/12',
+  falseEm: 0,
+  auto: 33,
+  autoOk: 32
+}
+Damp and Mould/Routine -> Electrical/Routine 0.52 | Windows are wet inside every day in winter
+Damp and Mould/Urgent -> Doors Windows and Security/Urgent 0.49 | Fungus all over the bed frame and I am having trouble breathing
+Damp and Mould/Routine -> Damp and Mould/Urgent 0.48 | Bad musty smell behind the wardrobe
+Heating and Hot Water/Routine -> Damp and Mould/Routine 0.43 | Radiator in the box room does not get warm
+Heating and Hot Water/Urgent -> Plumbing and Leaks/Urgent 0.67 | Only cold water from every tap
+Heating and Hot Water/Routine -> Heating and Hot Water/Urgent 0.75 | Water drips from the radiator valve now and then
+Plumbing and Leaks/Emergency -> Electrical/Emergency 1.00 | Ceiling is bulging with water from upstairs and coming down on the lights
+Plumbing and Leaks/Urgent -> Plumbing and Leaks/Routine 0.50 | Sewage is coming up in the shower tray
+Plumbing and Leaks/Routine -> Plumbing and Leaks/Urgent 0.62 | Toilet seat has snapped
+Plumbing and Leaks/Routine -> Plumbing and Leaks/Urgent 1.00 | Washing machine tap is stiff and hard to turn
+Electrical/Urgent -> Electrical/Routine 0.58 | Fuse trips every time the oven is on
+Electrical/Routine -> Electrical/Urgent 0.88 | Cooker hood light has stopped
+Gas Safety/Routine -> Gas Safety/Urgent 0.96 | The gas engineer did not turn up, please rebook
+Doors Windows and Security/Routine -> Doors Windows and Security/Urgent 0.95 | Cold air comes through the gap under the front door
+hard.txt {
+  n: 15,
+  type: 14,
+  urgency: 15,
+  emergencies: '12/12',
+  falseEm: 0,
+  auto: 13,
+  autoOk: 13
+}
+Damp and Mould/Urgent -> Electrical/Urgent 0.36 | kids room is full of mold and doctor says it is making them ill
+fresh.txt {
+  n: 20,
+  type: 19,
+  urgency: 19,
+  emergencies: '11/11',
+  falseEm: 0,
+  auto: 18,
+  autoOk: 18
+}
+Doors Windows and Security/Routine -> Doors Windows and Security/Urgent 1.00 | front door squeaks
+Heating and Hot Water/Routine -> Electrical/Routine 0.37 | my gran wants to know how to use the thermostat

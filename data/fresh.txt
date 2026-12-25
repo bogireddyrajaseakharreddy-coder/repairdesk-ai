@@ -1,0 +1,20 @@
+Gas Safety|Emergency|can smell gaz near the boiler
+Gas Safety|Emergency|weird sulphur smell in kitchen and headache
+Electrical|Emergency|extension lead has melted and there is smoke
+Electrical|Emergency|leak from upstairs is running down onto the fuse board
+Electrical|Emergency|I got zapped by the oven switch
+Heating and Hot Water|Emergency|my gran is 88 and her radiators are stone cold
+Heating and Hot Water|Emergency|heating broken, I am 8 months pregnant
+Plumbing and Leaks|Emergency|water spraying from the pipe and I cant stop it
+Plumbing and Leaks|Emergency|part of the living room ceiling fell down, soaking wet
+Doors Windows and Security|Emergency|someone tried to get in last night and the door frame is split
+Doors Windows and Security|Emergency|I was burgled and the window is gone
+Plumbing and Leaks|Routine|the kitchen tap is loose
+Electrical|Routine|need a new bulb in the stairwell light
+Gas Safety|Routine|what date is my gas check
+Heating and Hot Water|Routine|one radiator is a bit cold
+Doors Windows and Security|Routine|front door squeaks
+Damp and Mould|Routine|small bit of mould by the shower
+Electrical|Routine|smoke alarm battery is low
+Plumbing and Leaks|Routine|bath plug is missing
+Heating and Hot Water|Routine|my gran wants to know how to use the thermostat
